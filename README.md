@@ -15,15 +15,31 @@ The FreeMedium Chrome extension allows you to read Medium articles for free by b
 
 You can install the FreeMedium Chrome extension by following these steps:
 
-1. Download the extension files from the [GitHub repository](https://github.com/fferrin/free-medium).
+### Step 1: Download the Extension Files
 
-2. Open Google Chrome and go to the Extensions page by clicking on the three-dot menu in the top right corner, then selecting "More tools" > "Extensions".
+Choose one of the following methods to download the extension folder to your machine:
 
-3. Enable Developer mode by toggling the switch in the top right corner.
+**Option A: Download as ZIP (Easiest)**
+1. Go to the [GitHub repository](https://github.com/fferrin/free-medium)
+2. Click the green "Code" button
+3. Select "Download ZIP"
+4. Extract the ZIP file to a location on your computer (e.g., Downloads folder)
+5. Remember the location of the extracted folder
 
-4. Click on the "Load unpacked" button and **select the `extension` folder**.
+**Option B: Clone with Git**
+1. Open a terminal or command prompt
+2. Run: `git clone https://github.com/fferrin/free-medium.git`
+3. The repository will be cloned to your current directory
 
-5. The FreeMedium extension should now be installed and visible in the list of installed extensions.
+### Step 2: Install in Chrome
+
+1. Open Google Chrome and go to the Extensions page by clicking on the three-dot menu in the top right corner, then selecting "More tools" > "Extensions".
+
+2. Enable Developer mode by toggling the switch in the top right corner.
+
+3. Click on the "Load unpacked" button and **navigate to and select the `extension` folder** (located inside the downloaded/cloned free-medium folder).
+
+4. The FreeMedium extension should now be installed and visible in the list of installed extensions.
 
 ## Usage
 
